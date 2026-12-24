@@ -1468,7 +1468,7 @@ ${i2}
 // package.json
 var package_default = {
   name: "create-ft-app",
-  version: "0.1.6",
+  version: "0.1.7",
   private: true,
   description: "Scaffold a Turborepo project with the team's Node and SPA stack",
   bin: {
@@ -1656,7 +1656,7 @@ var catalog_default = {
   $comment: "The tested version set. `--versions latest` resolves each entry from the registry instead.",
   node: "24",
   pnpm: "12.16.1",
-  ftds: "v0.3.1",
+  ftds: "v0.3.3",
   shadcn: "4.23.0",
   postgres: "18",
   packages: {
